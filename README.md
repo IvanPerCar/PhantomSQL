@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="687" height="153" alt="image" src="https://github.com/user-attachments/assets/5d762d9d-989a-48b4-a902-dabcfdbd083c" />
+<img width="468" height="143" alt="image" src="https://github.com/user-attachments/assets/d81043be-c9ee-4106-86a4-939fa8567d55" />
 
   <h1>👻 Phantom SQL</h1>
   <p><b>Web Security Analysis & SQL Injection Testing Suite</b></p>
